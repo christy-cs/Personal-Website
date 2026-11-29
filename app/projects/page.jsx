@@ -43,7 +43,7 @@ const projects = () => {
             <p className="text-xs mt-4">★ Acquired foundational computing concepts and problem-solving techniques by learning the Java programming language.</p>
             
             {/*OfY OSC */}
-            <h2 className="text-lg font-bold">Option For Youth</h2>
+            <h2 className="text-lg font-bold">Options For Youth</h2>
             <p className="text-xs mt-4">Communication Intern June 2023 - August 2023</p>
             <p className="text-xs mt-4">★ Collaborated with a team to investigate the importance of effective communication during adolescence, analyzing various influential factors that impact youth interactions</p>
 
