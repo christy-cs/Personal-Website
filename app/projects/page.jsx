@@ -16,8 +16,8 @@ const projects = () => {
         <div classname="bg-white border-b-2 border-black p-2 flex items-center gap-2">
           {/* <div className="w-3 h-3 rounded-full bg-black"></div>
           <div className="w-3 h-3 rounded-full bg-black"></div> */}
-          <div className="flex-1 bg-white border-2 border-black rounded-full h-5 px-3 flex items-center">
-            <span className="text-[10px] font-bold">Experience</span>
+          <div className="flex-1 bg-white border-2 border-black rounded-full h-8 px-8">
+            <span className="text-[15px] font-bold">Experience</span>
           </div>
         </div>
         <div className="p-4">
@@ -43,8 +43,8 @@ const projects = () => {
             <p className="text-xs mt-4">★ Acquired foundational computing concepts and problem-solving techniques by learning the Java programming language.</p>
             
             {/*OfY OSC */}
-            <h2 className="text-lg font-bold">Student Coordinator w/ Discovery Partners Institute</h2>
-            <p className="text-xs mt-4">Communication Intern June 2022 - August 2022</p>
+            <h2 className="text-lg font-bold">Option For Youth</h2>
+            <p className="text-xs mt-4">Communication Intern June 2023 - August 2023</p>
             <p className="text-xs mt-4">★ Collaborated with a team to investigate the importance of effective communication during adolescence, analyzing various influential factors that impact youth interactions</p>
 
           </div>
