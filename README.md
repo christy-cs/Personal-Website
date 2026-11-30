@@ -17,7 +17,7 @@
 ![Preview](public/website.png)
 
 ### Timeline
--**January-March 2026:** 
+- **January-March 2026:** 
 Getting familiar with the concept of web development, practicing **HTML, React, CSS**, and **JavaScript** skills to build the web application, and using Figma to design the layout for the website
 
 - **March-April 2026**:
